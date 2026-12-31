@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102e29">
+<title>LionApps · Android setup</title>
+<meta name="description" content="Get LionLibrary, LionDownloader and Voice Media Deleter updates in the official Obtainium app.">
+<style>
+*{box-sizing:border-box}
+:root{--forest:#102e29;--paper:#faf8ee;--green:#d8f68b;--line:#d8dcd1}
+body{margin:0;font:16px/1.5 'Avenir Next','Segoe UI',sans-serif;background:var(--forest);color:var(--paper)}
+main{width:min(960px,92%);margin:0 auto;padding:clamp(18px,6vh,72px) 0}
+header,footer,.row,.action{display:flex;align-items:center;justify-content:space-between;gap:15px}
+header{padding-bottom:20px;border-bottom:1px solid #ffffff38}
+.brand{font-size:24px;font-weight:720;letter-spacing:-1px;display:flex;align-items:center;gap:10px}
+svg{width:34px;color:var(--green)}
+a{color:inherit;text-underline-offset:4px}
+header a,footer{font-size:14px;color:#d5e3d7}
+article{display:grid;grid-template-columns:1fr 1.04fr;gap:clamp(26px,6vw,74px);align-items:center;margin:44px 0}
+h1{font:normal clamp(48px,6vw,76px)/.99 Georgia,serif;letter-spacing:-.055em;margin:0 0 22px}
+em{color:var(--green)}
+p{margin:0;color:#d5e3d7;max-width:40ch}
+ul{padding:0;margin:28px 0 0;list-style:none}
+li{display:flex;align-items:center;gap:10px;padding:11px 0;border-top:1px solid #ffffff29;font-weight:600}
+li:before{content:"";width:8px;height:8px;border:2px solid var(--green);border-radius:50%}
+li small{margin-left:auto;color:#c7d9ce;font-weight:400}
+section{border-radius:24px;background:var(--paper);padding:clamp(20px,3.5vw,38px);color:var(--forest)}
+h2{font-size:21px;letter-spacing:-.6px;margin:0;display:flex;align-items:center;gap:10px}
+b{display:grid;place-items:center;width:28px;height:28px;border:1px solid #78978b;border-radius:50%;font-size:15px}
+section p,details{font-size:15px;color:#43574e;margin:9px 0 16px}
+.action{border-radius:12px;padding:14px 18px;font-weight:650;text-decoration:none;border:1px solid #91a99c}
+.primary{background:var(--forest);color:var(--green);border-color:var(--forest)}
+.action:hover{box-shadow:0 0 0 3px #95b987}
+.action:after{content:"↗";font-size:20px;line-height:1}
+hr{border:0;border-top:1px solid var(--line);margin:25px 0}
+summary{cursor:pointer;font-weight:600}
+details{margin:19px 0 0}
+details p{margin-bottom:0}
+footer{border-top:1px solid #ffffff38;padding-top:20px;justify-content:flex-start}
+footer img{background:white;border-radius:8px}
+footer div{max-width:44ch}
+#message:empty{display:none}
+@media(max-width:730px){main{max-width:485px}article{display:flex;flex-direction:column;align-items:stretch;margin:24px 0;gap:24px}h1{font-size:42px;margin-bottom:12px}h1 br{display:none}ul{margin-top:16px}li{padding:6px 0;font-size:14px}header{padding-bottom:12px}footer img{display:none}header a{font-size:13px}h2{font-size:19px}hr{margin:18px 0}}
+</style></head>
+<body>
+<main>
+<header><div class="brand"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m18 2 8 2 7 8-2 13-13 9L5 25 3 12l7-8Z"/><path d="m6 9 7 4 2 8 3 3 3-3 2-8 7-4M9 15l5 2m13-2-5 2m-7 4h6m-3 3v4m-4 0h8"/></svg>LionApps</div><a href="https://github.com/JayacharanR/LionApps/releases">View releases ↗</a></header>
+<article>
+<div>
+<h1>Three apps.<br> <em>One update list.</em></h1>
+<p>Set up Obtainium once on Android. It checks GitHub for new releases and lets you choose when to update.</p>
+<ul>
+<li>LionLibrary <small>Android 7+ · ARM64</small></li>
+<li>LionDownloader <small>Android 9+ · ARM64</small></li>
+<li>Voice Media Deleter <small>Android 14+</small></li>
+</ul>
+</div>
+<section aria-label="Set up on Android">
+<h2><b>1</b> Get Obtainium</h2>
+<p>Already have it? Skip to step 2. Otherwise install the official APK, open it, allow notifications and return here.</p>
+<a class="action" href="https://github.com/ImranR98/Obtainium/releases/latest/download/app-release.apk">Download Obtainium</a>
+<hr>
+<h2><b>2</b> Add the apps</h2>
+<p>Tap <strong>Continue</strong> in Obtainium, then pull down to refresh. Choose the apps you want to install.</p>
+<a class="action primary" id="add" href="LionApps.json" download>Add all 3 to Obtainium</a>
+<p id="message" role="status"></p>
+<details><summary>Need help opening the import?</summary>
+<p>Use your Android browser outside the chat app. Or <a href="LionApps.json" download>download the setup file</a> and select it in Obtainium under Settings → Import/Export → Obtainium import. Pull down to refresh the list.</p>
+<p>If Android asks, allow installs from Obtainium. If a signing key conflict appears, keep your current installation and contact the publisher.</p>
+<p><a href="https://github.com/ImranR98/Obtainium/releases/latest">Official Obtainium releases</a></p>
+</details>
+</section>
+</article>
+<footer><img src="setup.png" width="105" height="105" alt="Scan to open this page on Android"><div>Share <a href="https://jayacharanr.github.io/LionApps/">jayacharanr.github.io/LionApps/</a> for setup. No GitHub account needed. Importing adds the listings only.</div></footer>
+</main>
+<script src="setup.js"></script>
+</body></html>
