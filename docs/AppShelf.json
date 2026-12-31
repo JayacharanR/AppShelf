@@ -4,27 +4,27 @@
       "id": "com.singam.lionlibrary",
       "name": "LionLibrary",
       "author": "JayacharanR",
-      "url": "https://github.com/JayacharanR/LionApps",
+      "url": "https://github.com/JayacharanR/AppShelf",
       "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"filterReleaseTitlesByRegEx\":\"^lionlibrary-v[0-9]+(?:[.][0-9]+)+$\",\"apkFilterRegEx\":\"^LionLibrary-[0-9]+(?:[.][0-9]+)+[.]apk$\",\"versionExtractionRegEx\":\"[0-9]+(?:[.][0-9]+)+$\",\"allowedSigningCertHashes\":\"12f3d115d30d41509b77afc277e95d48ac9af4b4badb65b9907292c4f27616c2\",\"exemptFromBackgroundUpdates\":true}",
-      "apkUrls": "[[\"LionLibrary-2.0.apk\",\"https://github.com/JayacharanR/LionApps/releases/download/lionlibrary-v2.0/LionLibrary-2.0.apk\"]]",
+      "apkUrls": "[[\"LionLibrary-2.0.apk\",\"https://github.com/JayacharanR/AppShelf/releases/download/lionlibrary-v2.0/LionLibrary-2.0.apk\"]]",
       "latestVersion": "2.0"
     },
     {
       "id": "com.singam.liondownloader",
       "name": "LionDownloader",
       "author": "JayacharanR",
-      "url": "https://github.com/JayacharanR/LionApps",
+      "url": "https://github.com/JayacharanR/AppShelf",
       "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"filterReleaseTitlesByRegEx\":\"^liondownloader-v[0-9]+(?:[.][0-9]+)+$\",\"apkFilterRegEx\":\"^LionDownloader-[0-9]+(?:[.][0-9]+)+[.]apk$\",\"versionExtractionRegEx\":\"[0-9]+(?:[.][0-9]+)+$\",\"allowedSigningCertHashes\":\"4642f6f0111a0fd203a33eb3f4382c20a85ac49b239dd656f1bcdd8c2e5d9646\",\"exemptFromBackgroundUpdates\":true}",
-      "apkUrls": "[[\"LionDownloader-0.2.8.apk\",\"https://github.com/JayacharanR/LionApps/releases/download/liondownloader-v0.2.8/LionDownloader-0.2.8.apk\"]]",
+      "apkUrls": "[[\"LionDownloader-0.2.8.apk\",\"https://github.com/JayacharanR/AppShelf/releases/download/liondownloader-v0.2.8/LionDownloader-0.2.8.apk\"]]",
       "latestVersion": "0.2.8"
     },
     {
       "id": "io.github.jayacharanr.voicegallery",
       "name": "Voice Media Deleter",
       "author": "JayacharanR",
-      "url": "https://github.com/JayacharanR/LionApps",
+      "url": "https://github.com/JayacharanR/AppShelf",
       "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"filterReleaseTitlesByRegEx\":\"^voicemediadeleter-v[0-9]+(?:[.][0-9]+)+$\",\"apkFilterRegEx\":\"^VoiceMediaDeleter-[0-9]+(?:[.][0-9]+)+[.]apk$\",\"versionExtractionRegEx\":\"[0-9]+(?:[.][0-9]+)+$\",\"allowedSigningCertHashes\":\"a4c901eb797f989ec9c7cbd4968f214dd420b1e1e63ddebc0f213ae4cbde4d34\",\"exemptFromBackgroundUpdates\":true}",
-      "apkUrls": "[[\"VoiceMediaDeleter-1.1.0.apk\",\"https://github.com/JayacharanR/LionApps/releases/download/voicemediadeleter-v1.1.0/VoiceMediaDeleter-1.1.0.apk\"]]",
+      "apkUrls": "[[\"VoiceMediaDeleter-1.1.0.apk\",\"https://github.com/JayacharanR/AppShelf/releases/download/voicemediadeleter-v1.1.0/VoiceMediaDeleter-1.1.0.apk\"]]",
       "latestVersion": "1.1.0"
     }
   ]

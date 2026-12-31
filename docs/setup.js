@@ -6,13 +6,13 @@ function link(apps) {
   add.removeAttribute('download');
 }
 async function setup() {
-  const response = await fetch('LionApps.json', {cache:'no-cache'});
+  const response = await fetch('AppShelf.json', {cache:'no-cache'});
   if (!response.ok) throw new Error('Configuration unavailable');
   const {apps} = await response.json();
   link(apps);
   // Prefill the first screen with current versions. Obtainium performs all later checks.
   try {
-    const url = 'https://api.github.com/repos/JayacharanR/LionApps/releases?per_page=100';
+    const url = 'https://api.github.com/repos/JayacharanR/AppShelf/releases?per_page=100';
     const res = await fetch(url, {credentials:'omit',referrerPolicy:'no-referrer'});
     if (!res.ok) return;
     const releases = (await res.json()).filter(r => !r.draft && !r.prerelease)
