@@ -25,9 +25,9 @@ async function setup() {
         if (!title.test(r.name) || r.name !== r.tag_name) continue;
         const version = r.name.split('-v')[1];
         const a = r.assets.find(asset => file.test(asset.name) && asset.name.endsWith('-'+version+'.apk'));
-        if (!a || !Number.isSafeInteger(a.id) || a.state !== 'uploaded') continue;
+        if (!a || a.state !== 'uploaded') continue;
         app.latestVersion = version;
-        app.apkUrls = JSON.stringify([[a.name,'https://api.github.com/repos/JayacharanR/LionApps/releases/assets/'+a.id]]);
+        app.apkUrls = JSON.stringify([[a.name,app.url+'/releases/download/'+r.tag_name+'/'+a.name]]);
         break;
       }
     }
