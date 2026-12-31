@@ -26,6 +26,15 @@
       "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"filterReleaseTitlesByRegEx\":\"^voicemediadeleter-v[0-9]+(?:[.][0-9]+)+$\",\"apkFilterRegEx\":\"^VoiceMediaDeleter-[0-9]+(?:[.][0-9]+)+[.]apk$\",\"versionExtractionRegEx\":\"[0-9]+(?:[.][0-9]+)+$\",\"allowedSigningCertHashes\":\"a4c901eb797f989ec9c7cbd4968f214dd420b1e1e63ddebc0f213ae4cbde4d34\",\"exemptFromBackgroundUpdates\":true}",
       "apkUrls": "[[\"VoiceMediaDeleter-1.1.0.apk\",\"https://github.com/JayacharanR/AppShelf/releases/download/voicemediadeleter-v1.1.0/VoiceMediaDeleter-1.1.0.apk\"]]",
       "latestVersion": "1.1.0"
+    },
+    {
+      "id": "love.littlerituals",
+      "name": "Little Rituals",
+      "author": "JayacharanR",
+      "url": "https://github.com/JayacharanR/AppShelf",
+      "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"filterReleaseTitlesByRegEx\":\"^littlerituals-v[0-9]+(?:[.][0-9]+)+$\",\"apkFilterRegEx\":\"^LittleRituals-[0-9]+(?:[.][0-9]+)+[.]apk$\",\"versionExtractionRegEx\":\"[0-9]+(?:[.][0-9]+)+$\",\"allowedSigningCertHashes\":\"cdfcd5a1f46cdf82c7fa71a934d5748febc1c61179a71a63ede227e7e8132956\",\"exemptFromBackgroundUpdates\":true}",
+      "apkUrls": "[[\"LittleRituals-1.12.0.apk\",\"https://github.com/JayacharanR/AppShelf/releases/download/littlerituals-v1.12.0/LittleRituals-1.12.0.apk\"]]",
+      "latestVersion": "1.12.0"
     }
   ]
 }

@@ -4,6 +4,12 @@ const message = document.getElementById('message');
 function link(apps) {
   add.href = 'obtainium://apps/' + encodeURIComponent(JSON.stringify(apps));
   add.removeAttribute('download');
+  const only = document.getElementById('rituals');
+  const rituals = apps.filter(app => app.id === 'love.littlerituals');
+  if (rituals.length === 1) {
+    only.href = 'obtainium://apps/' + encodeURIComponent(JSON.stringify(rituals));
+    only.removeAttribute('download');
+  }
 }
 async function setup() {
   const response = await fetch('AppShelf.json', {cache:'no-cache'});
