@@ -15,8 +15,8 @@
       "author": "JayacharanR",
       "url": "https://github.com/JayacharanR/AppShelf",
       "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"filterReleaseTitlesByRegEx\":\"^liondownloader-v[0-9]+(?:[.][0-9]+)+$\",\"apkFilterRegEx\":\"^LionDownloader-[0-9]+(?:[.][0-9]+)+[.]apk$\",\"versionExtractionRegEx\":\"[0-9]+(?:[.][0-9]+)+$\",\"allowedSigningCertHashes\":\"4642f6f0111a0fd203a33eb3f4382c20a85ac49b239dd656f1bcdd8c2e5d9646\",\"exemptFromBackgroundUpdates\":true}",
-      "apkUrls": "[[\"LionDownloader-0.2.8.apk\",\"https://github.com/JayacharanR/AppShelf/releases/download/liondownloader-v0.2.8/LionDownloader-0.2.8.apk\"]]",
-      "latestVersion": "0.2.8"
+      "apkUrls": "[[\"LionDownloader-0.2.10.apk\",\"https://github.com/JayacharanR/AppShelf/releases/download/liondownloader-v0.2.10/LionDownloader-0.2.10.apk\"]]",
+      "latestVersion": "0.2.10"
     },
     {
       "id": "io.github.jayacharanr.voicegallery",
