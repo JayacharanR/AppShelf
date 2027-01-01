@@ -33,8 +33,8 @@
       "author": "JayacharanR",
       "url": "https://github.com/JayacharanR/AppShelf",
       "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"sortMethodChoice\":\"date\",\"filterReleaseTitlesByRegEx\":\"^littlerituals-v[0-9]+(?:[.][0-9]+)+$\",\"apkFilterRegEx\":\"^LittleRituals-[0-9]+(?:[.][0-9]+)+[.]apk$\",\"versionExtractionRegEx\":\"[0-9]+(?:[.][0-9]+)+$\",\"allowedSigningCertHashes\":\"cdfcd5a1f46cdf82c7fa71a934d5748febc1c61179a71a63ede227e7e8132956\",\"exemptFromBackgroundUpdates\":true}",
-      "apkUrls": "[[\"LittleRituals-1.12.0.apk\",\"https://github.com/JayacharanR/AppShelf/releases/download/littlerituals-v1.12.0/LittleRituals-1.12.0.apk\"]]",
-      "latestVersion": "1.12.0"
+      "apkUrls": "[[\"LittleRituals-1.13.0.apk\",\"https://github.com/JayacharanR/AppShelf/releases/download/littlerituals-v1.13.0/LittleRituals-1.13.0.apk\"]]",
+      "latestVersion": "1.13.0"
     }
   ]
 }
